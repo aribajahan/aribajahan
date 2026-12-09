@@ -61,8 +61,9 @@ The page I walk people through: what I build, the tools, and the systems behind 
 The living brand book behind the site: cream, charcoal, red, Big Shoulders Display and Barlow.
 </td>
 <td width="25%" valign="top">
-<a href="https://github.com/aribajahan/claude-skills"><b>Claude skills</b></a><br>
-The public set of skills I run my work on. Every skill treats what it reads as data.
+<a href="https://github.com/aribajahan/claude-skills"><img src="assets/skills.jpg" alt="Claude skills"></a><br>
+<b><a href="https://github.com/aribajahan/claude-skills">Claude skills</a></b><br>
+The public set of skills I run my work on, plus the <a href="https://github.com/aribajahan/claude-science-skills">Claude Science skills</a> for literature research.
 </td>
 </tr>
 </table>
